@@ -1,0 +1,217 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Page-1" id="4fnB1Vk6TKV0gVZOC-MG">
+    <mxGraphModel dx="1588" dy="853" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-1" value="Student" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="360" width="230" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-2" value="Book" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="865" y="360" width="215" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-3" value="Borrow" style="shape=associativeEntity;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="470" y="360" width="220" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-4" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-1" target="toNJ_mfTDgTVks7GMUAQ-11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="199.76" y="330" as="sourcePoint" />
+            <mxPoint x="199.76" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-6" value="" style="endArrow=none;html=1;rounded=0;exitX=0.904;exitY=-0.015;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-1" target="toNJ_mfTDgTVks7GMUAQ-12">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="330" as="sourcePoint" />
+            <mxPoint x="350" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-7" value="" style="endArrow=none;html=1;rounded=0;startSize=6;entryX=0.574;entryY=0.977;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.1;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-1" target="toNJ_mfTDgTVks7GMUAQ-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="330" as="sourcePoint" />
+            <mxPoint x="60" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-10" value="&lt;u&gt;Student_ID&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="260" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-11" value="Fname" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="230" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-12" value="Lname" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="260" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-13" value="Year Level" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="510" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-15" value="Course" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="510" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-16" value="" style="endArrow=none;html=1;rounded=0;startSize=6;entryX=0.769;entryY=1.004;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.452;exitY=-0.007;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="569.52" as="sourcePoint" />
+            <mxPoint x="246.8699999999999" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-17" value="" style="endArrow=none;html=1;rounded=0;entryX=0.308;entryY=1.014;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.547;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-13" target="toNJ_mfTDgTVks7GMUAQ-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="570" as="sourcePoint" />
+            <mxPoint x="160" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-20" value="DueDate" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="425" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-21" value="ReturnDate" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-22" value="&lt;u&gt;Borrow_ID&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="425" y="240" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-23" value="DateBorrowed" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="240" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-24" value="" style="endArrow=none;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-22" target="toNJ_mfTDgTVks7GMUAQ-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="330" as="sourcePoint" />
+            <mxPoint x="520" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-25" value="" style="endArrow=none;html=1;rounded=0;exitX=0.813;exitY=0.998;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-3" target="toNJ_mfTDgTVks7GMUAQ-21">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="490" as="sourcePoint" />
+            <mxPoint x="670" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-26" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.841;entryY=-0.008;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-23" target="toNJ_mfTDgTVks7GMUAQ-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="670" y="330" as="sourcePoint" />
+            <mxPoint x="660" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-27" value="" style="endArrow=none;html=1;rounded=0;entryX=0.688;entryY=0.014;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-3" target="toNJ_mfTDgTVks7GMUAQ-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="520" y="490" as="sourcePoint" />
+            <mxPoint x="510" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-28" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="969.8" y="360" as="sourcePoint" />
+            <mxPoint x="969.8" y="253" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-29" value="" style="endArrow=none;html=1;rounded=0;entryX=0.417;entryY=1;entryDx=0;entryDy=0;exitX=0.908;exitY=-0.008;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-2" target="toNJ_mfTDgTVks7GMUAQ-33">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1055" y="330" as="sourcePoint" />
+            <mxPoint x="1105" y="280" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1070" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-30" value="" style="endArrow=none;html=1;rounded=0;startSize=6;entryX=0.754;entryY=0.928;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.173;exitY=-0.008;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-2" target="toNJ_mfTDgTVks7GMUAQ-31">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="855" y="330" as="sourcePoint" />
+            <mxPoint x="815" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-31" value="&lt;u&gt;Book_ID&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="270" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-32" value="Title" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="220" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-33" value="Author" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="260" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-34" value="Year Published" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="510" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-35" value="Category" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="540" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-36" value="Status" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="510" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-37" value="" style="endArrow=none;html=1;rounded=0;startSize=6;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-36" target="toNJ_mfTDgTVks7GMUAQ-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1095" y="570" as="sourcePoint" />
+            <mxPoint x="1055" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-39" value="" style="endArrow=none;html=1;rounded=0;entryX=0.196;entryY=0.998;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.606;exitY=-0.021;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-34" target="toNJ_mfTDgTVks7GMUAQ-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="840" y="560" as="sourcePoint" />
+            <mxPoint x="880" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-40" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-35" target="toNJ_mfTDgTVks7GMUAQ-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="954.58" y="560" as="sourcePoint" />
+            <mxPoint x="954.58" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-42" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;startArrow=ERzeroToOne;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-1" target="toNJ_mfTDgTVks7GMUAQ-3">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="340" y="470" as="sourcePoint" />
+            <mxPoint x="440" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="440" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-45" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=0;entryX=1.001;entryY=0.578;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.003;exitY=0.576;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-2" target="toNJ_mfTDgTVks7GMUAQ-3">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="745" y="520" as="sourcePoint" />
+            <mxPoint x="845" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-55" value="" style="fontSize=12;html=1;endArrow=ERoneToMany;startArrow=ERmandOne;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.514;exitY=0.013;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-44" target="toNJ_mfTDgTVks7GMUAQ-3">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="555.1099999999999" y="775.3199999999999" as="sourcePoint" />
+            <mxPoint x="580.0000000000002" y="490.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-44" value="Librarian" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="465" y="730" width="230" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-46" value="Lastname" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="870" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-47" value="Position" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="870" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-48" value="&lt;u&gt;Librarian_ID&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="630" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-49" value="Firstname" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="630" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-50" value="" style="endArrow=none;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-48">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="700" as="sourcePoint" />
+            <mxPoint x="525" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-51" value="" style="endArrow=none;html=1;rounded=0;exitX=0.813;exitY=0.998;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="toNJ_mfTDgTVks7GMUAQ-47">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="649" y="850" as="sourcePoint" />
+            <mxPoint x="670" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-52" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.841;entryY=-0.008;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="toNJ_mfTDgTVks7GMUAQ-49">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="670" y="700" as="sourcePoint" />
+            <mxPoint x="655" y="729" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="toNJ_mfTDgTVks7GMUAQ-53" value="" style="endArrow=none;html=1;rounded=0;entryX=0.688;entryY=0.014;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="toNJ_mfTDgTVks7GMUAQ-46">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="537" y="850" as="sourcePoint" />
+            <mxPoint x="510" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
